@@ -1,0 +1,12 @@
+/* ANNLEE. Marks maps one key to a whole graphic. Never use it for body text. */
+@font-face{font-family:"ANNLEE Display";src:url("@@display@@") format("opentype");font-display:block}
+@font-face{font-family:"ANNLEE Signal";src:url("@@signal@@") format("opentype");font-display:block}
+@font-face{font-family:"ANNLEE Marks";src:url("@@marks@@") format("opentype");font-display:block}
+:root{
+ --zh:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC","Source Han Sans SC",sans-serif;
+ --d:"ANNLEE Display",var(--zh);
+ --m:"ANNLEE Signal","ANNLEE Display",var(--zh);
+ --logo:"ANNLEE Marks";
+ font-family:var(--m);font-synthesis:none;font-kerning:normal;
+}
+.mark{display:inline-block;font:normal 1em/1 var(--logo);letter-spacing:0;white-space:nowrap}
